@@ -1,0 +1,81 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "designation": "Ordinateur Portable",
+      "prix_unitaire": 8500,
+      "categorie_id": 1
+    },
+    {
+      "id": "2",
+      "designation": "Écran 24 pouces",
+      "prix_unitaire": 2200,
+      "categorie_id": 1
+    },
+    {
+      "id": "3",
+      "designation": "Clavier sans fil",
+      "prix_unitaire": 350,
+      "categorie_id": 1
+    },
+    {
+      "id": "4",
+      "designation": "Souris ergonomique",
+      "prix_unitaire": 280,
+      "categorie_id": 1
+    },
+    {
+      "id": "5",
+      "designation": "Développement Web",
+      "prix_unitaire": 5000,
+      "categorie_id": 2
+    },
+    {
+      "id": "6",
+      "designation": "Support technique mensuel",
+      "prix_unitaire": 1500,
+      "categorie_id": 2
+    },
+    {
+      "id": "7",
+      "designation": "Formation React JS",
+      "prix_unitaire": 3000,
+      "categorie_id": 3
+    },
+    {
+      "id": "8",
+      "designation": "Formation Cybersécurité",
+      "prix_unitaire": 4500,
+      "categorie_id": 3
+    },
+    {
+      "designation": "Lenovo",
+      "prix_unitaire": 5000,
+      "categorie_id": null,
+      "id": "SLMC1HlNHhQ"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "nom": "Informatique",
+      "tva": 20
+    },
+    {
+      "id": "2",
+      "nom": "Services",
+      "tva": 10
+    },
+    {
+      "id": "3",
+      "nom": "Formation",
+      "tva": 0
+    },
+    {
+      "nom": "PC",
+      "tva": 20,
+      "id": "d1HLoWirGAI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
